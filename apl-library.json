@@ -1,0 +1,20 @@
+{
+  "name": "twikit",
+  "package": "twikit",
+  "version": "1.0.0",
+  "title": "مكتبة twikit — مكتبة twikit للغة APL للغة APL",
+  "description": "مكتبة twikit للغة APL. كلمات عربية للغة APL تلف حزمة twikit.",
+  "entry": "twikit_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "twikit"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "twikit"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-twikit"
+}

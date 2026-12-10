@@ -3,7 +3,7 @@
  "package": "twikit",
  "version": "1.0.0",
  "title": "مكتبة twikit للغة APL",
- "description": "مكتبة twikit للغة APL. كلمات عربية للغة APL تلف حزمة twikit.",
+ "description": "التفاعل مع منصّة إكس دون مفاتيح بأسماء عربية: المنشورات والمجتمعات.",
  "entry": "twikit_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
